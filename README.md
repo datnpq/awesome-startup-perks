@@ -22,6 +22,7 @@ Every entry links to the official page and has a **last verified** date. Amounts
 | [Google for Startups Cloud Program](https://cloud.google.com/startup) ✅ | Start tier: $2,000 in Google Cloud credits. Funded tiers (Scale, Scale AI): $200K–$350K over two years | Start: founded in the past 2 years, working MVP, clear business model, plans to seek venture funding. Funded tiers: founded in the last 3–5 years, verifiable Pre-Seed to Series A funding. Agencies, consultancies and dev shops are not accepted | 2026-10-30 |
 | [AWS Activate](https://aws.amazon.com/startups/credits) ✅ | Founders (self-funded): start with $1,000; select participants may qualify for up to $5,000. Portfolio: up to $200,000 with an Org ID from an Activate Provider | Pre-Series B, founded in the last 10 years, AWS account on a paid plan | 2026-10-30 |
 | [Microsoft for Startups](https://www.microsoft.com/en-us/startups) | Up to $150,000 in Azure credits, plus AI models and developer tools | Not stated on the page | 2026-10-30 |
+| [Startup Credit Checker](https://creditable.vc/startup-credit-checker) | Free checklist for six programs including AWS, Google Cloud and Microsoft. No login needed. | Open to anyone. Check each provider’s country and startup requirements before applying. | 2026-12-13 |
 
 **Maintainer notes**
 
